@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Profesional</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- variables de paleta de colores --- */
+        :root {
+            --bg-color: #FFF5F5;       /* Rosa pastel muy suave de fondo */
+            --primary-pink: #F3C5C5;   /* Rosa pastel medio */
+            --accent-pink: #E09090;    /* Rosa fuerte/viejo profesional */
+            --dark-text: #4A3E3E;      /* Marrón/rosa muy oscuro para texto (evita el negro rígido) */
+            --white: #FFFFFF;
+        }
+
+        /* --- Estilos Generales --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark-text);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        /* --- Tipografía Romántica y Profesional --- */
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 3rem;
+            color: var(--accent-pink);
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--dark-text);
+            font-weight: 300;
+        }
+
+        /* --- Reproductor de Música Discreto --- */
+        .audio-container {
+            margin: 20px auto;
+            text-align: center;
+        }
+        
+        audio {
+            filter: sepia(20%) saturate(70%) hue-rotate(300deg); /* Suaviza el color del reproductor nativo */
+            opacity: 0.8;
+        }
+
+        /* --- Galería Estilo Masonry (Diferentes Tamaños) --- */
+        .gallery-container {
+            max-width: 1200px;
+            margin: 0 auto 60px auto;
+            columns: 3 300px; /* Crea columnas automáticas según el ancho de pantalla */
+            column-gap: 20px;
+        }
+
+        .gallery-item {
+            background-color: var(--white);
+            display: inline-block;
+            width: 100%;
+            margin-bottom: 20px;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(224, 144, 144, 0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 4px;
+        }
+
+        /* --- Sección de Descargas (PDFs) --- */
+        .downloads-section {
+            max-width: 900px;
+            margin: 0 auto 60px auto;
+            text-align: center;
+        }
+
+        .downloads-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: var(--accent-pink);
+            margin-bottom: 30px;
+        }
+
+        .pdf-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .pdf-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid var(--primary-pink);
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+        }
+
+        .pdf-card:hover {
+            background-color: var(--primary-pink);
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        /* --- Sección de Contacto (Aproximadamente 4.5 cm de ancho) --- */
+        .contact-section {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid var(--primary-pink);
+        }
+
+        /* 4.5cm equivalen aproximadamente a 170px en pantallas estándar de 96dpi */
+        .contact-btn {
+            display: inline-block;
+            width: 170px; 
+            height: auto;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .contact-btn:hover {
+            transform: scale(1.08);
+        }
+
+        .contact-btn img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mis Creaciones</h1>
+        <p class="subtitle">Portafolio Profesional</p>
+        
+        <div class="audio-container">
+            <audio src="musica.mp3" controls loop></audio>
+        </div>
+    </header>
+
+    <main class="gallery-container">
+        <div class="gallery-item"><img src="foto1.jpg" alt="Contenido 1"></div>
+        <div class="gallery-item"><img src="foto2.png" alt="Contenido 2"></div>
+        <div class="gallery-item"><img src="foto3.jpg" alt="Contenido 3"></div>
+        <div class="gallery-item"><img src="foto4.png" alt="Contenido 4"></div>
+        <div class="gallery-item"><img src="foto5.png" alt="Contenido 5"></div>
+        <div class="gallery-item"><img src="foto6.png" alt="Contenido 6"></div>
+        <div class="gallery-item"><img src="foto7.png" alt="Contenido 7"></div>
+        <div class="gallery-item"><img src="foto8.jpg" alt="Contenido 8"></div>
+        <div class="gallery-item"><img src="foto9.jpg" alt="Contenido 9"></div>
+    </main>
+
+    <section class="downloads-section">
+        <h2>Documentación y Proyectos</h2>
+        <div class="pdf-grid">
+            <a href="Proyecto1.pdf"  target="_blank" rel = "noreferrer" class="pdf-card">
+                📄 Descargar Proyecto 1
+            </a>
+            <a href="Proyecto2.pdf" target="_blank" rel = "noreferrer" class="pdf-card">
+                📄 Descargar Proyecto 2
+            </a>
+            <a href="Proyecto3.pdf" target="_blank" rel = "noreferrer" class="pdf-card">
+                📄 Descargar Proyecto 3
+            </a>
+        </div>
+    </section>
+
+    <footer class="contact-section">
+        <p style="margin-bottom: 15px; font-size: 0.9rem;">¿Quiéres trabajar conmigo? ¡Hablemos!</p>
+        <a href="https://forms.gle/Wert1GXWr6gNEdBX9" target="_blank" rel="noopener noreferrer" class="contact-btn">
+            <img src="contacto.png" alt="Botón de Contacto">
+        </a>
+    </footer>
+
+</body>
+</html>
